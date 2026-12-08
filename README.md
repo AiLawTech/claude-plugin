@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-  <img src="assets/logo-light.png" alt="AI Lawyer" width="72" height="72">
-</picture>
-
 # AI Lawyer
 
 Claude plugin for [AI Lawyer](https://ailawyer.pro). It connects Claude to your AI Lawyer account over MCP and adds skills for legal research, document review, agreement drafting and keeping work organized by case.
