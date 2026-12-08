@@ -1,6 +1,6 @@
 ---
 name: case-organization
-description: Organize work in AI Lawyer into cases. Create a case for a matter, move chats and documents into it, set standing instructions, and report what a case holds. Use when the user asks to create, rename or tidy a case or folder, to group chats or documents by matter, or asks what is in a case.
+description: "Organize work in AI Lawyer into cases. Create a case for a matter, move chats and documents into it, set standing instructions, and report what a case holds. Use when the user asks to create, rename or tidy a case or folder, to group chats or documents by matter, or asks what is in a case."
 ---
 
 # Organizing work into cases

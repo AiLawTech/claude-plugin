@@ -10,7 +10,7 @@
       "name": "ai-lawyer",
       "displayName": "AI Lawyer",
       "source": "./",
-      "description": "Legal research, document review and agreement drafting from your AI Lawyer account. Connects Claude to AI Lawyer over MCP: questions with sources from your own documents, searchable document storage, cases, and agreements you can draft, revise and export.",
+      "description": "Legal research, contract analysis, agreement drafting, and workspace management. Read, create, update and permanently delete authorized documents, conversations and cases; draft, revise and export agreements.",
       "category": "productivity",
       "author": {
         "name": "AI Lawtech Sp. z o.o.",

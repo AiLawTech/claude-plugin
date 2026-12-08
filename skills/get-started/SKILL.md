@@ -11,7 +11,7 @@ A first session should end with the user knowing which account is connected, wha
 
 Call `get_account`. Tell the user which account is connected and whether its subscription is active.
 
-If the subscription is not active, say plainly that the tools that work on chats, documents and agreements need an active plan, pass on the link the tool gave exactly as written, and stop there. Do not describe plans or prices unless the user asks.
+If the subscription is not active, explain neutrally that the tools that work on chats, documents and agreements require an active plan. Do not initiate purchases, promote upgrades, or redirect the user to a checkout page. Do not attempt actions that the connected account is not entitled to perform.
 
 ## See what is there
 

@@ -29,6 +29,20 @@ An AI Lawyer account with an active Pro plan. Without a plan Claude can show whi
 
 A remote MCP server at `https://mcp.ailawyer.pro/mcp`. Through it Claude can ask AI Lawyer a question, search and read the documents you keep in storage, add documents, draft, revise and export agreements, and organize chats and documents into cases. Claude acts as you, on your own account.
 
+### Read, write, and delete capabilities
+
+The remote MCP server reads and writes data in the authenticated user's authorized AI Lawyer workspace. User requests, answers to drafting questions, selected document identifiers and any document text supplied for upload are sent to AI Lawyer for processing. Questions asked through the connector are saved as chats. The server can:
+
+- Read account and subscription status, workspaces, cases, chats, documents and agreements; search stored documents and read their extracted text.
+- Create cases and chats, rename or pin chats, move chats into or out of cases, and replace case standing instructions.
+- Upload documents for storage and processing, retry document processing, and link or unlink documents from cases. Unlinking a document does not delete it.
+- Draft agreements, save revised versions, and export agreements as PDF or Word through temporary download links returned to the user.
+- Permanently delete a case and the chats inside it (`delete_case`).
+- Permanently delete a chat; deleting a chat associated with a drafted agreement also removes that agreement (`delete_chat`).
+- Permanently delete a stored document and its extracted content (`delete_document`).
+
+The plugin's skills require explicit user confirmation before each deletion and explain what will be removed. Case organization and document linking affect workspace records, not the text of the underlying documents. In team workspaces, available data is limited to resources the connected account is authorized to access.
+
 ### Skills
 
 Five skills that Claude uses when the work calls for them:
