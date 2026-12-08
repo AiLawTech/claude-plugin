@@ -1,0 +1,23 @@
+{
+  "name": "ai-lawyer",
+  "displayName": "AI Lawyer",
+  "version": "1.0.0",
+  "description": "Legal research, document review and agreement drafting from your AI Lawyer account. Connects Claude to AI Lawyer over MCP: questions with sources from your own documents, searchable document storage, cases, and agreements you can draft, revise and export.",
+  "author": {
+    "name": "AI Lawtech Sp. z o.o.",
+    "url": "https://ailawyer.pro"
+  },
+  "homepage": "https://ailawyer.pro/docs/use-ai-lawyer-in-claude-and-chatgpt",
+  "privacyPolicyUrl": "https://ailawyer.pro/privacy-policy",
+  "repository": "https://github.com/AiLawTech/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law",
+    "legal-research",
+    "contract-review",
+    "agreements",
+    "document-drafting",
+    "document-search"
+  ]
+}
