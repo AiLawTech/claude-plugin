@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Set up and try AI Lawyer after connecting it. Use when the user has just installed AI Lawyer, asks what it can do, asks how to start, or a tool answers that the account has no active plan.
+description: Set up and try AI Lawyer after connecting it. Use when the user has just connected AI Lawyer, asks what it can do, asks how to start, or a tool answers that the account has no active plan.
 ---
 
 # Getting started with AI Lawyer
