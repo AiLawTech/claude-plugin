@@ -1,7 +1,7 @@
 {
   "name": "ai-lawyer",
   "displayName": "AI Lawyer",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Legal research, contract analysis, agreement drafting, and workspace management. Read, create, update and permanently delete authorized documents, conversations and cases; draft, revise and export agreements.",
   "author": {
     "name": "AI Lawtech Sp. z o.o.",
