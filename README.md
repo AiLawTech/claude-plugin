@@ -1,6 +1,6 @@
 # AI Lawyer
 
-AI Lawyer connects Claude to the user's authorized AI Lawyer workspace for legal research, document review, agreement drafting, and case management. The plugin includes five skills and one remote MCP server. Answers and drafts are AI-generated legal information and working drafts, not advice from a licensed lawyer. Qualified legal review is recommended before relying on, signing, or filing any output.
+[AI Lawyer](https://ailawyer.pro) connects Claude to the user's authorized AI Lawyer workspace for legal research, document review, agreement drafting, and case management. The plugin includes five skills and one remote MCP server. Answers and drafts are AI-generated legal information and working drafts, not advice from a licensed lawyer. Qualified legal review is recommended before relying on, signing, or filing any output.
 
 ## Account requirements
 
